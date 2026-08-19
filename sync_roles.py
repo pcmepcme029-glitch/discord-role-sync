@@ -4,7 +4,7 @@ from supabase import create_client, Client
 
 # Code එක ඇතුළේ Token එක paste කරන්න එපා. Environment Variable එකෙන් ඒක auto ගන්නවා!
 DISCORD_BOT_TOKEN = os.environ.get("DISCORD_BOT_TOKEN")
-GUILD_ID = "1215548325860737088"
+GUILD_ID = "1281968083509972995"
 SUPABASE_URL = "https://thvyutjntfbxtmsewwrk.supabase.co"
 SUPABASE_KEY = os.environ.get("SUPABASE_SERVICE_ROLE_KEY")
 
